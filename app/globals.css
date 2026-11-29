@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap');
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
@@ -25,6 +26,8 @@
 
 :root {
   color-scheme: dark;
+  --font-orbitron: 'Orbitron';
+  --font-rajdhani: 'Rajdhani';
   --background: #0b0a22;
   --foreground: #f8f7ff;
   --card: #15123b;

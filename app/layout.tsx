@@ -1,19 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Orbitron, Rajdhani } from 'next/font/google'
 import './globals.css'
-
-const orbitron = Orbitron({
-  subsets: ['latin'],
-  weight: ['600', '700', '800', '900'],
-  variable: '--font-orbitron',
-})
-
-const rajdhani = Rajdhani({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-rajdhani',
-})
 
 export const metadata: Metadata = {
   title: 'DODGE — Ready. Set. Dodge!',
@@ -59,7 +46,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${orbitron.variable} ${rajdhani.variable}`}>
+    <html lang="en">
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
